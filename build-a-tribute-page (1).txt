@@ -1,0 +1,136 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="main">
+      <h1 id="title">Paula Modersohn Becker</h1>
+      <figure id="img-div">
+        <img id="image"
+        src="https://www.dailyartmagazine.com/wp-content/uploads/2018/02/Paula_Modersohn-Becker_018-e1651223889636.jpeg"
+        alt="Paula Modersohn-Becker, Self-Portrait, 1906."></img>
+        <figcaption id="img-caption">Paula Modersohn-Becker, Self-Portrait, 1906. Wikimedia Commons (public domain). Detail.</figcaption>
+      </figure>
+      <section id="tribute-info">
+        <h3>Timeline of Paula Modersohn-Becker’s life</h3>
+        <ul>
+          <li><strong>1876</strong> Born in Dresden, Germany, into a cultured middle-class family.</li>
+         <li><strong>1876</strong> Born in Dresden, Germany, into a cultured middle-class family.</li> 
+         <li><strong>1892</strong> Moves with her family to Bremen; spends months in London taking painting lessons.</li> 
+         <li><strong>1896</strong> Enrolls at the School of Drawing and Painting for Women in Berlin.</li> 
+         <li><strong>1898</strong> First visit to the Worpswede artists’ colony; meets Clara Westhoff and Rainer Maria Rilke.</li> 
+         <li><strong>1900</strong> First stay in Paris (Académie Colarossi); encounters modern French art.</li> 
+         <li><strong>1901</strong> Marries painter Otto Modersohn and settles in Worpswede.</li> 
+         <li><strong>1903</strong> Extended return to Paris; consolidates a bold, simplified style.</li> 
+         <li><strong>1905</strong> Further Paris period deepens focus on portraits of women and children.</li> 
+         <li><strong>1906</strong> Lives independently in Paris; creates pioneering nude self-portraits.</li> 
+         <li><strong>1907</strong> Returns to Worpswede; gives birth to daughter Mathilde.</li> 
+         <li><strong>1907</strong> Dies 18 days after childbirth, likely from an embolism, at age 31.</li> 
+         <li><strong>1927</strong> Paula Modersohn-Becker Museum opens in Bremen—the first museum dedicated to a female artist.</li>
+        </ul>
+      <p id="text"><strong>"She painted the things and objects of Worpswede… which nobody else had seen or could paint in that way."<strong></p>
+      <p id="name"><italic>Rainer Maria Rilke<italic></p>
+      </section>
+      <a id="tribute-link"
+      href="https://www.museen-boettcherstrasse.de/english" target="_blank">Visit Paula Modersohn-Becker's museum </a>
+    </main>
+  </body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+html{
+  font-size: 10px;
+}
+body{
+  font-size:1.6rem;
+  display: block;
+  text-align: center;
+  color: #262523;
+  margin:0;
+}
+#main {
+  margin: 30px 8px;
+  padding: 15px;
+  border-radius: 5px;
+  background: #D9D7D2;
+
+img{
+  max-width: 100%;
+  display: block;
+  height: auto;
+  margin: 0 auto;
+}
+h1{
+  font-size: 5rem;
+  font-family: Arial black;
+  color: #BF3B3B;
+}
+#img-div {
+  border: 2px solid #BF3B3B;
+  padding: 30px;
+  margin: 0;
+}
+#img-caption{
+  font-size: 1.2rem;
+  font-family: Verdana;
+  color: #8C8C8B;
+  padding: 10px 0px 0px 0px;
+  text-align: left;
+}
+h3{
+  font-size: 3rem;
+  font-family: Verdana;
+  color: #BF3B3B;
+}
+ul{
+  max-width: 40%;
+  margin: 0 auto;
+  text-align: left;
+  line-height: 1.8;
+  font-family: verdana;
+  font-size: 1.4rem;
+  color: #262523;
+}
+#text{
+  max-width: 30%;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.2;
+  font-family: verdana;
+  font-size: 1.5rem;
+  color: #BF3B3B;
+  padding-top: 20px;
+}
+#name{
+  max-width: 30%;
+  margin: 0 auto;
+  text-align: center;
+  font-family: verdana;
+  font-size: 1.2rem;
+  padding-top: 5px;
+  padding-bottom: 20px;
+}
+#tribute-link{
+  margin: 10px auto;
+  text-align: center;
+  font-family: verdana;
+  font-size: 1.2rem;
+  padding: 20px;
+}
+a {
+  color: #BF3B3B;
+  padding: 10px;
+}
+
+a:visited {
+  color: #BF6060;
+}
+
+** end of styles.css **
+
