@@ -1,0 +1,124 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset= "UTF-8">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Formulario de Encuesta</title>
+  </head>
+<body>
+  <div class="formulario">
+  <h1 id="title">Formulario de encuesta</h1>
+  <p id="description">Las siguientes preguntas son para que conozcamos mejor tus gustos y experiencias en torno al arte</p>
+  <form id="survey-form" method="post">
+  <fieldset>
+    <label id="name-label" for="name">Escriba aquí su nombre<input id="name" type="text" placeholder="Jacinto Garcia" required </label>
+    <label id="email-label" for="email">Escriba aquí email de contacto<input id="email" type="email" placeholder="jacintogarcia@email.com" required </label>
+  </fieldset>
+  <fieldset>
+    <label id="number-label" for="number">¿Cuantas exposiciones visitas anualmente?<input id="number" type="number" min="3" max="100" placeholder="23" required </label>
+    <label for="name-label">Útima exposición que hayas visitado<input id="name-label"></input> </label>
+  </fieldset>
+  <fieldset>
+    <label>¿Que te interesa más?
+      <select id="dropdown" >
+      <option value="">(Elige una opción)</option>
+      <option value="1">Prácticas contempóraneas</option>
+      <option value="2">Grandes maestros de la pintura</option>
+      <option value="3">Representaciones de acontencimientos históricos</option>
+      <option value="4">Instalación en el espacio público</option>
+      <option value="5">Performance de impacto social</option>
+      </select>
+    </label>
+  </fieldset>
+  <fieldset>
+    <label>¿Consumes arte desde las redes sociales?</label>
+    <label for="yes"><input id="yes" type="radio" name="account-type" value="afirmative" class="inline" checked /> Si</label>
+    <label for="no"><input id="no" type="radio" name="account-type" value="negative" class="inline" checked /> No</label>
+    </fieldset>
+    <fieldset>
+    <label>Indica desde cuales lo consumes</label>
+    <label><input type="checkbox" value="facebook" class="inline"> Facebook</input></label>
+    <label><input type="checkbox" value="instagram" class="inline"> Instagram</input></label>
+    <label><input type="checkbox" value="pinterest" class="inline"> Pinterest</input></label>
+    <label><input type="checkbox" value="google" class="inline"> Google arts and culture</input></label>
+  </fieldset>
+  <fieldset>
+    <label>Cuentanos tu experiencia con el arte</label>
+    <textarea placeholder="Como artísta plástica mi relación con el arte es..." ></textarea>
+  </fieldset>
+  <label for="button"><input id="submit" type="submit" value="Submit"></input<
+    </label>
+  </div>
+</body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+body{
+  font-family: Tahoma;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  background-color: #A8A13B;
+  color: #333333;
+  font-size: 16px;
+}
+h1, p{
+  margin:10px;
+  text-align: center;
+}
+p{
+  font-size: 16px;
+  
+}
+form {
+  width: 60vw;
+  max-width: 500px;
+  min-width: 300px;
+  margin: 0 auto;
+  padding-bottom: 2em;
+}
+fieldset{
+  border: none;
+  padding: 2rem 0;
+  border-bottom: 2px solid #333333;
+}
+input,
+textarea,
+select {
+  margin: 10px 0 0 0;
+  width: 100%;
+  min-height: 2em;
+}
+input, textarea, select {
+  background-color: #f2efe9;
+  border: none;
+  color: black;
+}
+.inline {
+  width: unset;
+  margin: 0 0.5em 0 0;
+  vertical-align: middle;
+}
+label{
+  display: block;
+  margin: 0.5rem 0;
+}
+placeholder{
+  font-family: Tahoma;
+  font-size: 12px;
+}
+.formulario {
+  width: 80%;
+  background-color: #E4DFD5;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  max-width: 500px;
+
+** end of styles.css **
+
